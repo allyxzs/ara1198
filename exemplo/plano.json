@@ -1,0 +1,40 @@
+{
+  "entries": [
+    {
+      "name": "Emergency contact — Ana",
+      "kind": "contact",
+      "days": 365,
+      "done": true
+    },
+    {
+      "name": "Local emergency number saved",
+      "kind": "contact",
+      "days": 365,
+      "done": true
+    },
+    {
+      "name": "First-aid course (adult)",
+      "kind": "course",
+      "days": 20,
+      "done": true
+    },
+    {
+      "name": "CPR refresher",
+      "kind": "course",
+      "days": -10,
+      "done": false
+    },
+    {
+      "name": "Home drill — evacuation",
+      "kind": "drill",
+      "days": 15,
+      "done": false
+    },
+    {
+      "name": "Workplace drill",
+      "kind": "drill",
+      "days": 90,
+      "done": true
+    }
+  ]
+}
